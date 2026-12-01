@@ -39,4 +39,4 @@ permalink: /cv/
 - **Software engineering:** program analysis, refactoring, software architecture, empirical methods
 - **Programming:** Python, Java, C, C++, MATLAB
 
-See [Publications](/publications/), [Teaching](/teaching/) and [Supervision](/supervision/) for details.
+See [Publications]({{ '/publications/' | relative_url }}), [Teaching]({{ '/teaching/' | relative_url }}) and [Supervision]({{ '/supervision/' | relative_url }}) for details.

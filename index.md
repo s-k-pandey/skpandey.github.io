@@ -17,4 +17,4 @@ I am Institute Supervisor and a member of the Board of Examiners in the Engineer
 - **AI and Software Engineering for Autonomous and Robotics Systems:** robotic and drone software, automotive perception data quality, architecture and reliability of robotic software stacks
 - **Trustworthy and Safety-Critical AI:** validation of AI-generated software, explainability and traceability
 
-**Prospective students.** I welcome motivated BSc, MSc, EngD and PhD candidates interested in these topics. Please email me with your CV and a short description of your interests. See [Supervision](/supervision/) for current topics.
+**Prospective students.** I welcome motivated BSc, MSc, EngD and PhD candidates interested in these topics. Please email me with your CV and a short description of your interests. See [Supervision]({{ '/supervision/' | relative_url }}) for current topics.

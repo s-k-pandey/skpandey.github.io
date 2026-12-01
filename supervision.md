@@ -8,7 +8,7 @@ I supervise students at every level, from bachelor theses to PhDs, and connect t
 
 ## Current
 
-- **PhD (co-supervisor), since Sep 2024:** Mohammad Abu Ahammed Babu, University of Gothenburg and Volvo Cars (DeVeLoP project). Data quality and data leakage in automotive perception systems; many joint publications (see [Publications](/publications/))
+- **PhD (co-supervisor), since Sep 2024:** Mohammad Abu Ahammed Babu, University of Gothenburg and Volvo Cars (DeVeLoP project). Data quality and data leakage in automotive perception systems; many joint publications (see [Publications]({{ '/publications/' | relative_url }}))
 - **EngD (institute supervisor):** University of Groningen. AI for requirements engineering in an industrial context
 - **EngD (institute supervisor), from 1 Jan 2027:** new Engineering Doctorate project with Kroes Marine Projects (Netherlands)
 - **MSc internship:** fault localization in robotics and drone software systems

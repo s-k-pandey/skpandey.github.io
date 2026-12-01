@@ -37,7 +37,7 @@ cv_pdf: ""
 # ---------------------------------------------------------------------
 # Technical settings — no need to change these
 # ---------------------------------------------------------------------
-baseurl: ""
+# baseurl is set automatically by GitHub Pages (works for any repository name)
 markdown: kramdown
 kramdown:
   input: GFM

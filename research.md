@@ -62,4 +62,4 @@ Extending AI-for-SE to settings where reliability and explainability are hard re
 - **Amazon** and **Microsoft** (USA): AI-enabled software engineering and development practices
 - **Ventura Systems** and **Kroes Marine Projects** (Netherlands): software engineering for industrial autonomous systems
 
-Replication packages and tools accompany my papers where possible. See [Publications](/publications/) for the full list.
+Replication packages and tools accompany my papers where possible. See [Publications]({{ '/publications/' | relative_url }}) for the full list.

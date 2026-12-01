@@ -30,4 +30,4 @@ I teach across the bachelor, master and Engineering Doctorate (EngD) levels at t
 
 ## Thesis supervision
 
-I supervise BSc and MSc theses and internships on AI for software engineering, robotics software and trustworthy AI. See [Supervision](/supervision/).
+I supervise BSc and MSc theses and internships on AI for software engineering, robotics software and trustworthy AI. See [Supervision]({{ '/supervision/' | relative_url }}).
